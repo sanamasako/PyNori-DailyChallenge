@@ -1,0 +1,84 @@
+{
+  "difficult": "false",
+  "verified": "false",
+  "verifier": "None",
+  "type": "overworld",
+  "steps": 25,
+  "population": 6,
+  "enemypool": [
+    "Deer God",
+    "Oh Deer",
+    "Siwi",
+    "Bayet",
+    "Abby See",
+    "Optimistick",
+    "Clef"
+  ],
+  "floors": 3,
+  "FloorData": {
+    "Floor1": {
+      "Room1": "spike",
+      "Room2": "memory",
+      "Room3": "stairs"
+    },
+    "Floor2": {
+      "Room1": "guards",
+      "Room2": "memory",
+      "Room3": "match1",
+      "Room4": "stairs"
+    },
+    "Floor3": {
+      "Room1": "stairs",
+      "Room2": "match1",
+      "Room3": "mirror",
+      "Room4": "match2",
+      "Room5": "stairs"
+    },
+    "Floor4": {},
+    "Floor5": {},
+    "Floor6": {},
+    "Floor7": {},
+    "Floor8": {},
+    "Floor9": {},
+    "Floor10": {}
+  },
+  "FloorRooms": {
+    "Floor1": 3,
+    "Floor2": 4,
+    "Floor3": 5,
+    "Floor4": 5,
+    "Floor5": 4,
+    "Floor6": 2,
+    "Floor7": 5,
+    "Floor8": 3,
+    "Floor9": 2,
+    "Floor10": 5
+  },
+  "PlayerStats": {
+    "HP": 390,
+    "ATK": 13,
+    "DEF": 3,
+    "Lvl": 1,
+    "VP": 70
+  },
+  "Weather": {
+    "TempF": 31,
+    "TempC": -1,
+    "TempStateF": "moderate cold",
+    "TempStateC": "deadly heat",
+    "Humidity": "neutral",
+    "Wind": "breezy",
+    "Season": "Spring",
+    "Rain": "moderate",
+    "Conditions": [
+      "snow",
+      "wind"
+    ]
+  },
+  "CustomEnemy": {
+    "HP": 111,
+    "ATK": 4,
+    "DEF": 11,
+    "Lvl": 2
+  }
+}
