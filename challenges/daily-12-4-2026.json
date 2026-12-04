@@ -1,0 +1,111 @@
+{
+  "difficult": "false",
+  "verified": "false",
+  "verifier": "None",
+  "type": "battle",
+  "steps": 10,
+  "population": 5,
+  "enemypool": [
+    "Deer God",
+    "Optimistick",
+    "Pessimistick",
+    "Drizzly Bear",
+    "Simi"
+  ],
+  "floors": 10,
+  "FloorData": {
+    "Floor1": {
+      "Room1": "stairs",
+      "Room2": "booby",
+      "Room3": "mirror",
+      "Room4": "saws",
+      "Room5": "stairs"
+    },
+    "Floor2": {
+      "Room1": "mirror",
+      "Room2": "stairs"
+    },
+    "Floor3": {
+      "Room1": "jumps",
+      "Room2": "stairs"
+    },
+    "Floor4": {
+      "Room1": "jumps",
+      "Room2": "stairs",
+      "Room3": "match2",
+      "Room4": "memory",
+      "Room5": "stairs"
+    },
+    "Floor5": {
+      "Room1": "spike",
+      "Room2": "match2",
+      "Room3": "stairs"
+    },
+    "Floor6": {
+      "Room1": "memory",
+      "Room2": "mirror",
+      "Room3": "stairs",
+      "Room4": "dark",
+      "Room5": "stairs"
+    },
+    "Floor7": {
+      "Room1": "saws",
+      "Room2": "jumps",
+      "Room3": "stairs"
+    },
+    "Floor8": {
+      "Room1": "booby",
+      "Room2": "dark",
+      "Room3": "stairs"
+    },
+    "Floor9": {
+      "Room1": "booby",
+      "Room2": "guards",
+      "Room3": "jumps",
+      "Room4": "stairs"
+    },
+    "Floor10": {
+      "Room1": "match2",
+      "Room2": "spike",
+      "Room3": "stairs"
+    }
+  },
+  "FloorRooms": {
+    "Floor1": 5,
+    "Floor2": 2,
+    "Floor3": 2,
+    "Floor4": 5,
+    "Floor5": 3,
+    "Floor6": 5,
+    "Floor7": 3,
+    "Floor8": 3,
+    "Floor9": 4,
+    "Floor10": 3
+  },
+  "PlayerStats": {
+    "HP": 472,
+    "ATK": 19,
+    "DEF": 13,
+    "Lvl": 2,
+    "VP": 150
+  },
+  "Weather": {
+    "TempF": 115,
+    "TempC": 46,
+    "TempStateF": "extreme heat",
+    "TempStateC": "extreme heat",
+    "Humidity": "mildly dry",
+    "Wind": "calm",
+    "Season": "Autumn",
+    "Rain": "torrential",
+    "Conditions": [
+      "rain"
+    ]
+  },
+  "CustomEnemy": {
+    "HP": 647,
+    "ATK": 15,
+    "DEF": 21,
+    "Lvl": 3
+  }
+}
