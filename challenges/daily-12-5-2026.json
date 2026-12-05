@@ -1,0 +1,90 @@
+{
+  "difficult": "false",
+  "verified": "false",
+  "verifier": "None",
+  "type": "battle",
+  "steps": 25,
+  "population": 12,
+  "enemypool": [
+    "Optimistick",
+    "Clef",
+    "Simi",
+    "Siwi",
+    "Pessimistick",
+    "Stranger",
+    "Bayet",
+    "Abby See",
+    "Miyu",
+    "Deer God",
+    "Drizzly Bear",
+    "Oh Deer"
+  ],
+  "floors": 4,
+  "FloorData": {
+    "Floor1": {
+      "Room1": "spike",
+      "Room2": "stairs"
+    },
+    "Floor2": {
+      "Room1": "guards",
+      "Room2": "match2",
+      "Room3": "stairs"
+    },
+    "Floor3": {
+      "Room1": "mirror",
+      "Room2": "dark",
+      "Room3": "spike",
+      "Room4": "stairs",
+      "Room5": "stairs"
+    },
+    "Floor4": {
+      "Room1": "stairs",
+      "Room2": "stairs"
+    },
+    "Floor5": {},
+    "Floor6": {},
+    "Floor7": {},
+    "Floor8": {},
+    "Floor9": {},
+    "Floor10": {}
+  },
+  "FloorRooms": {
+    "Floor1": 2,
+    "Floor2": 3,
+    "Floor3": 5,
+    "Floor4": 2,
+    "Floor5": 3,
+    "Floor6": 2,
+    "Floor7": 2,
+    "Floor8": 3,
+    "Floor9": 3,
+    "Floor10": 3
+  },
+  "PlayerStats": {
+    "HP": 366,
+    "ATK": 18,
+    "DEF": 9,
+    "Lvl": 2,
+    "VP": 100
+  },
+  "Weather": {
+    "TempF": -2,
+    "TempC": -19,
+    "TempStateF": "extreme cold",
+    "TempStateC": "extreme cold",
+    "Humidity": "neutral",
+    "Wind": "deadly wind",
+    "Season": "Autumn",
+    "Rain": "torrential",
+    "Conditions": [
+      "snow",
+      "wind"
+    ]
+  },
+  "CustomEnemy": {
+    "HP": 249,
+    "ATK": 23,
+    "DEF": 10,
+    "Lvl": 2
+  }
+}
