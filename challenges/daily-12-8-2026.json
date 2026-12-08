@@ -1,0 +1,105 @@
+{
+  "difficult": "false",
+  "verified": "false",
+  "verifier": "None",
+  "type": "lair",
+  "steps": 55,
+  "population": 28,
+  "enemypool": [
+    "Deer God",
+    "Siwi",
+    "Simi",
+    "Optimistick",
+    "Abby See",
+    "Ore Gano",
+    "Oh Deer",
+    "Clef",
+    "Drizzly Bear",
+    "Bayet",
+    "Miyu",
+    "Pessimistick",
+    "Stranger"
+  ],
+  "floors": 7,
+  "FloorData": {
+    "Floor1": {
+      "Room1": "mirror",
+      "Room2": "spike",
+      "Room3": "stairs",
+      "Room4": "mirror",
+      "Room5": "stairs"
+    },
+    "Floor2": {
+      "Room1": "dark",
+      "Room2": "spike",
+      "Room3": "booby",
+      "Room4": "stairs",
+      "Room5": "stairs"
+    },
+    "Floor3": {
+      "Room1": "guards",
+      "Room2": "stairs"
+    },
+    "Floor4": {
+      "Room1": "spike",
+      "Room2": "stairs",
+      "Room3": "booby",
+      "Room4": "mirror",
+      "Room5": "stairs"
+    },
+    "Floor5": {
+      "Room1": "saws",
+      "Room2": "stairs"
+    },
+    "Floor6": {
+      "Room1": "dark",
+      "Room2": "stairs"
+    },
+    "Floor7": {
+      "Room1": "spike",
+      "Room2": "stairs"
+    },
+    "Floor8": {},
+    "Floor9": {},
+    "Floor10": {}
+  },
+  "FloorRooms": {
+    "Floor1": 5,
+    "Floor2": 5,
+    "Floor3": 2,
+    "Floor4": 5,
+    "Floor5": 2,
+    "Floor6": 2,
+    "Floor7": 2,
+    "Floor8": 2,
+    "Floor9": 4,
+    "Floor10": 3
+  },
+  "PlayerStats": {
+    "HP": 483,
+    "ATK": 7,
+    "DEF": 9,
+    "Lvl": 2,
+    "VP": 170
+  },
+  "Weather": {
+    "TempF": 11,
+    "TempC": -12,
+    "TempStateF": "moderate cold",
+    "TempStateC": "moderate cold",
+    "Humidity": "mildly humid",
+    "Wind": "breezy",
+    "Season": "Autumn",
+    "Rain": "moderate",
+    "Conditions": [
+      "snow",
+      "wind"
+    ]
+  },
+  "CustomEnemy": {
+    "HP": 297,
+    "ATK": 27,
+    "DEF": 5,
+    "Lvl": 1
+  }
+}
