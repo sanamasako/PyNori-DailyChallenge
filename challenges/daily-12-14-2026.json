@@ -1,0 +1,70 @@
+{
+  "difficult": "false",
+  "verified": "false",
+  "verifier": "None",
+  "type": "battle",
+  "steps": 90,
+  "population": 31,
+  "enemypool": [
+    "Drizzly Bear",
+    "Clef",
+    "Stranger",
+    "Oh Deer",
+    "Simi"
+  ],
+  "floors": 1,
+  "FloorData": {
+    "Floor1": {
+      "Room1": "stairs",
+      "Room2": "stairs"
+    },
+    "Floor2": {},
+    "Floor3": {},
+    "Floor4": {},
+    "Floor5": {},
+    "Floor6": {},
+    "Floor7": {},
+    "Floor8": {},
+    "Floor9": {},
+    "Floor10": {}
+  },
+  "FloorRooms": {
+    "Floor1": 2,
+    "Floor2": 5,
+    "Floor3": 2,
+    "Floor4": 2,
+    "Floor5": 2,
+    "Floor6": 3,
+    "Floor7": 4,
+    "Floor8": 3,
+    "Floor9": 3,
+    "Floor10": 4
+  },
+  "PlayerStats": {
+    "HP": 32,
+    "ATK": 13,
+    "DEF": 16,
+    "Lvl": 3,
+    "VP": 170
+  },
+  "Weather": {
+    "TempF": 8,
+    "TempC": -13,
+    "TempStateF": "moderate cold",
+    "TempStateC": "moderate cold",
+    "Humidity": "very humid",
+    "Wind": "deadly wind",
+    "Season": "Autumn",
+    "Rain": "torrential",
+    "Conditions": [
+      "snow",
+      "wind"
+    ]
+  },
+  "CustomEnemy": {
+    "HP": 105,
+    "ATK": 11,
+    "DEF": 24,
+    "Lvl": 4
+  }
+}
