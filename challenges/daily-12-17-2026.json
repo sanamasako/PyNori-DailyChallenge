@@ -1,0 +1,98 @@
+{
+  "difficult": "false",
+  "verified": "false",
+  "verifier": "None",
+  "type": "battle",
+  "steps": 90,
+  "population": 33,
+  "enemypool": [
+    "Simi",
+    "Clef",
+    "Pessimistick",
+    "Miyu",
+    "Stranger",
+    "Oh Deer",
+    "Abby See",
+    "Ore Gano",
+    "Deer God"
+  ],
+  "floors": 7,
+  "FloorData": {
+    "Floor1": {
+      "Room1": "jumps",
+      "Room2": "mirror",
+      "Room3": "stairs"
+    },
+    "Floor2": {
+      "Room1": "dark",
+      "Room2": "guards",
+      "Room3": "stairs",
+      "Room4": "stairs"
+    },
+    "Floor3": {
+      "Room1": "booby",
+      "Room2": "memory",
+      "Room3": "memory",
+      "Room4": "guards",
+      "Room5": "stairs"
+    },
+    "Floor4": {
+      "Room1": "mirror",
+      "Room2": "stairs"
+    },
+    "Floor5": {
+      "Room1": "stairs",
+      "Room2": "stairs"
+    },
+    "Floor6": {
+      "Room1": "jumps",
+      "Room2": "dark",
+      "Room3": "stairs"
+    },
+    "Floor7": {
+      "Room1": "guards",
+      "Room2": "stairs"
+    },
+    "Floor8": {},
+    "Floor9": {},
+    "Floor10": {}
+  },
+  "FloorRooms": {
+    "Floor1": 3,
+    "Floor2": 4,
+    "Floor3": 5,
+    "Floor4": 2,
+    "Floor5": 2,
+    "Floor6": 3,
+    "Floor7": 2,
+    "Floor8": 5,
+    "Floor9": 5,
+    "Floor10": 3
+  },
+  "PlayerStats": {
+    "HP": 432,
+    "ATK": 14,
+    "DEF": 6,
+    "Lvl": 1,
+    "VP": 70
+  },
+  "Weather": {
+    "TempF": 34,
+    "TempC": 1,
+    "TempStateF": "mild cold",
+    "TempStateC": "mild cold",
+    "Humidity": "very dry",
+    "Wind": "windy",
+    "Season": "Autumn",
+    "Rain": "none",
+    "Conditions": [
+      "wind"
+    ]
+  },
+  "CustomEnemy": {
+    "HP": 473,
+    "ATK": 4,
+    "DEF": 4,
+    "Lvl": 1
+  }
+}
