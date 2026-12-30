@@ -1,0 +1,81 @@
+{
+  "difficult": "false",
+  "verified": "false",
+  "verifier": "None",
+  "type": "overworld",
+  "steps": 35,
+  "population": 18,
+  "enemypool": [
+    "Optimistick",
+    "Pessimistick",
+    "Drizzly Bear",
+    "Deer God",
+    "Simi",
+    "Ore Gano",
+    "Siwi",
+    "Clef",
+    "Stranger",
+    "Oh Deer",
+    "Abby See",
+    "Miyu",
+    "Bayet"
+  ],
+  "floors": 1,
+  "FloorData": {
+    "Floor1": {
+      "Room1": "match1",
+      "Room2": "booby",
+      "Room3": "mirror",
+      "Room4": "memory",
+      "Room5": "stairs"
+    },
+    "Floor2": {},
+    "Floor3": {},
+    "Floor4": {},
+    "Floor5": {},
+    "Floor6": {},
+    "Floor7": {},
+    "Floor8": {},
+    "Floor9": {},
+    "Floor10": {}
+  },
+  "FloorRooms": {
+    "Floor1": 5,
+    "Floor2": 2,
+    "Floor3": 3,
+    "Floor4": 3,
+    "Floor5": 4,
+    "Floor6": 5,
+    "Floor7": 2,
+    "Floor8": 3,
+    "Floor9": 4,
+    "Floor10": 3
+  },
+  "PlayerStats": {
+    "HP": 277,
+    "ATK": 12,
+    "DEF": 10,
+    "Lvl": 2,
+    "VP": 200
+  },
+  "Weather": {
+    "TempF": 20,
+    "TempC": -7,
+    "TempStateF": "moderate cold",
+    "TempStateC": "moderate cold",
+    "Humidity": "mildly dry",
+    "Wind": "strong wind",
+    "Season": "Summer",
+    "Rain": "torrential",
+    "Conditions": [
+      "snow",
+      "wind"
+    ]
+  },
+  "CustomEnemy": {
+    "HP": 767,
+    "ATK": 21,
+    "DEF": 27,
+    "Lvl": 4
+  }
+}
