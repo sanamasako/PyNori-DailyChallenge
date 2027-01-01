@@ -1,0 +1,93 @@
+{
+  "difficult": "false",
+  "verified": "false",
+  "verifier": "None",
+  "type": "battle",
+  "steps": 95,
+  "population": 43,
+  "enemypool": [
+    "Oh Deer",
+    "Drizzly Bear",
+    "Optimistick",
+    "Siwi"
+  ],
+  "floors": 6,
+  "FloorData": {
+    "Floor1": {
+      "Room1": "spike",
+      "Room2": "stairs"
+    },
+    "Floor2": {
+      "Room1": "saws",
+      "Room2": "jumps",
+      "Room3": "stairs",
+      "Room4": "match1",
+      "Room5": "stairs"
+    },
+    "Floor3": {
+      "Room1": "guards",
+      "Room2": "stairs",
+      "Room3": "booby",
+      "Room4": "stairs"
+    },
+    "Floor4": {
+      "Room1": "match1",
+      "Room2": "memory",
+      "Room3": "stairs"
+    },
+    "Floor5": {
+      "Room1": "booby",
+      "Room2": "match1",
+      "Room3": "stairs"
+    },
+    "Floor6": {
+      "Room1": "match1",
+      "Room2": "jumps",
+      "Room3": "jumps",
+      "Room4": "stairs"
+    },
+    "Floor7": {},
+    "Floor8": {},
+    "Floor9": {},
+    "Floor10": {}
+  },
+  "FloorRooms": {
+    "Floor1": 2,
+    "Floor2": 5,
+    "Floor3": 4,
+    "Floor4": 3,
+    "Floor5": 3,
+    "Floor6": 4,
+    "Floor7": 4,
+    "Floor8": 3,
+    "Floor9": 5,
+    "Floor10": 2
+  },
+  "PlayerStats": {
+    "HP": 330,
+    "ATK": 6,
+    "DEF": 9,
+    "Lvl": 2,
+    "VP": 90
+  },
+  "Weather": {
+    "TempF": 26,
+    "TempC": -3,
+    "TempStateF": "moderate cold",
+    "TempStateC": "moderate cold",
+    "Humidity": "very humid",
+    "Wind": "powerful wind",
+    "Season": "Winter",
+    "Rain": "moderate",
+    "Conditions": [
+      "snow",
+      "wind"
+    ]
+  },
+  "CustomEnemy": {
+    "HP": 289,
+    "ATK": 24,
+    "DEF": 11,
+    "Lvl": 2
+  }
+}
