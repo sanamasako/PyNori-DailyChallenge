@@ -1,0 +1,92 @@
+{
+  "difficult": "false",
+  "verified": "false",
+  "verifier": "None",
+  "type": "overworld",
+  "steps": 90,
+  "population": 45,
+  "enemypool": [
+    "Miyu",
+    "Siwi",
+    "Oh Deer",
+    "Bayet",
+    "Simi"
+  ],
+  "floors": 6,
+  "FloorData": {
+    "Floor1": {
+      "Room1": "memory",
+      "Room2": "stairs"
+    },
+    "Floor2": {
+      "Room1": "dark",
+      "Room2": "guards",
+      "Room3": "stairs"
+    },
+    "Floor3": {
+      "Room1": "memory",
+      "Room2": "booby",
+      "Room3": "match1",
+      "Room4": "jumps",
+      "Room5": "stairs"
+    },
+    "Floor4": {
+      "Room1": "spike",
+      "Room2": "stairs"
+    },
+    "Floor5": {
+      "Room1": "mirror",
+      "Room2": "jumps",
+      "Room3": "guards",
+      "Room4": "booby",
+      "Room5": "stairs"
+    },
+    "Floor6": {
+      "Room1": "jumps",
+      "Room2": "stairs"
+    },
+    "Floor7": {},
+    "Floor8": {},
+    "Floor9": {},
+    "Floor10": {}
+  },
+  "FloorRooms": {
+    "Floor1": 2,
+    "Floor2": 3,
+    "Floor3": 5,
+    "Floor4": 2,
+    "Floor5": 5,
+    "Floor6": 2,
+    "Floor7": 5,
+    "Floor8": 5,
+    "Floor9": 2,
+    "Floor10": 2
+  },
+  "PlayerStats": {
+    "HP": 91,
+    "ATK": 2,
+    "DEF": 3,
+    "Lvl": 1,
+    "VP": 120
+  },
+  "Weather": {
+    "TempF": 39,
+    "TempC": 4,
+    "TempStateF": "mild cold",
+    "TempStateC": "mild cold",
+    "Humidity": "very humid",
+    "Wind": "windy",
+    "Season": "Summer",
+    "Rain": "moderate",
+    "Conditions": [
+      "rain",
+      "wind"
+    ]
+  },
+  "CustomEnemy": {
+    "HP": 605,
+    "ATK": 11,
+    "DEF": 4,
+    "Lvl": 1
+  }
+}
